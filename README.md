@@ -1,6 +1,6 @@
 # BEAMvirtual
 
-Plays your videos into Zoom, Teams and other meeting apps as a camera, with sound. Build a playlist, loop one video or the whole list, and pick **BEAMvirtual Camera** as the camera in the meeting. By [BEAM Events](https://beamevents.com).
+Plays your videos into Zoom, Teams and other meeting apps as a camera, with sound. Build a playlist, loop one video or the whole list, add a live camera, capture device, screen or window (full picture or in a box you size and move on top of the video), and pick **BEAMvirtual Camera** as the camera in the meeting. By [BEAM Events](https://beamevents.com).
 
 This repository only holds the **installers and updates**.
 
